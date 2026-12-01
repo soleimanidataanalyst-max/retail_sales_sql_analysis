@@ -1,0 +1,64 @@
+\# Retail Sales Analysis with SQL
+
+
+
+\## Project Overview
+
+A retail sales analysis project built with SQLite and SQL to explore sales performance and identify business insights.
+
+
+
+\## Project Objectives
+
+\- Calculate total sales revenue.
+
+\- Analyze product performance.
+
+\- Compare sales across categories.
+
+\- Explore monthly revenue trends.
+
+\- Count total sales records.
+
+
+
+\## Tools
+
+\- SQLite
+
+\- DB Browser for SQLite
+
+\- SQL
+
+
+
+\## Project Structure
+
+\- `Database/` — SQLite database
+
+\- `SQL\_Queries/` — SQL analysis queries
+
+\- `Documentation/` — Project documentation
+
+
+
+\## Key Findings
+
+\- Total Revenue: 5,010
+
+\- Total Sales Records: 10
+
+\- Data covers January to March 2026.
+
+
+
+\## Dataset
+
+This project uses 10 fictional sample sales records created for educational and portfolio purposes.
+
+
+
+\## Important Note
+
+Revenue is not the same as profit. Profit was not calculated because product cost data is not available.
+
