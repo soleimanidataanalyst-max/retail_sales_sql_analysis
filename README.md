@@ -55,6 +55,19 @@ A retail sales analysis project built with SQLite and SQL to explore sales perfo
 \## Dataset
 
 This project uses 10 fictional sample sales records created for educational and portfolio purposes.
+## Key Business Insights
+
+### Revenue Performance
+- Total Revenue: **$9,747,747.93**
+- Highest Revenue Month: **November** ($1,461,756.25)
+- Lowest Revenue Month: **April** ($493,207.12)
+
+### Country Performance
+- The United Kingdom generated the highest revenue.
+- The Top 10 countries generated approximately 97.3% of total revenue.
+
+### Business Observation
+Sales revenue varied considerably across months, while the United Kingdom accounted for the largest share of revenue among the top 10 countries.
 
 
 
