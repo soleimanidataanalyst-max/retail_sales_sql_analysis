@@ -68,6 +68,9 @@ This project uses 10 fictional sample sales records created for educational and 
 
 ### Business Observation
 Sales revenue varied considerably across months, while the United Kingdom accounted for the largest share of revenue among the top 10 countries.
+## Dashboard Preview
+
+![Online Retail Sales Dashboard](Screenshot%202026-11-28%20095021.png)
 
 
 
